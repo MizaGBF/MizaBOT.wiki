@@ -73,4 +73,4 @@ Long story short, you won't ever need to fill those but I'm still putting the st
 2. Get your key under **Your Unique Developer API Key** and input it in `config.json` under `pastebin` → `dev_key`
 3. Under `pastebin` → `user`, put your user name
 4. Under `pastebin` → `pass`, put your password
-5. Save and restart the bot, and use the hidden command `$getPastebinUserKey` to retrieve your user key and put it under `pastebin` → `user_key`, put your password. Save and restart again.
+5. Save and restart the bot, and use the hidden command `$getPastebinUserKey` to retrieve your user key and put it under `pastebin` → `user_key`. Save and restart again.
