@@ -54,6 +54,21 @@ This step is optional and follow the same steps as my [Raidfinder](https://githu
 At this point in time, your bot folder should look that way, or similar:  
 ![Folder](https://cdn.discordapp.com/attachments/614716155646705676/729729904228433981/unknown.png)
 
+### Complete config.json  
+You might now want to complete `config.json`.  
+1. In Discord, open settings, click on **Appearance** and enable the **Developper Mode**. It allows to right click on anything and copy their IDs.  
+2. You want a server for the bot, so please make one. Then right click on the server and copy its ID to `config.json` under `ids` → `debug_server`. Do the same for the channel where you want the bot to put important messages.  
+3. Right click on yourself to get your ID and put it under `ids` → `owner`.  
+4. Fill the rest of the IDs if you want to but I recommend putting 0 instead as you won't need them for a test run.  
+5. You gotta do the same for the bot custom emotes, under `emotes`. Upload an emote of your choice to your bot discord, type an antislash `\` followed by your emote to retrieve the id (example, if it gives you `<:fire:614733962736042005>`, the emote ID is `614733962736042005`). Then, copy the ID to the corresponding emote in `config.json`.  
+
+### Inviting your bot to your server  
+1. Go back to the [Bot Page](https://discord.com/developers/applications/)
+2. Copy the **Client ID**
+3. Insert it into `https://discordapp.com/oauth2/authorize?client_id=HERE&scope=bot&permissions=1074252864` where I put `HERE`
+4. Visit the url in your browser and select the server where to invite the bot  
+You also can edit the permissions part, in the url, using [this tool](https://discordapi.com/permissions.html).  
+
 ### Setting up Heroku
 Before starting, you'll need the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli) and [git](https://git-scm.com/downloads).  
 Keep in mind a free account can only run the bot for around 22 days per month.
@@ -63,7 +78,7 @@ Keep in mind a free account can only run the bot for around 22 days per month.
 4. Input a name and select your region, and click **Create App**
 5. Click on your app (the url should be `https://dashboard.heroku.com/apps/your-app-name`)
 6. Go to **Deploy** and under **Deploy using Heroku Git** to push the bot to Heroku
-7. The bot should be up and runnng. If not, check under **Worker** if there is a worker sets to `python3 bot.py`. You can also click on **More** and **view logs** to check error messages
+7. The bot should be up and running. If not, check under **Worker** if there is a worker sets to `python3 bot.py`. You can also click on **More** and **view logs** to check error messages
 
 ### Setting up Pastebin (Very Optional)  
 You might have noticed a `pastebin` section in `config.json`.  
