@@ -8,6 +8,6 @@ It's designed for a lightweight and responsive usage on the [Heroku](https://www
 Check the [readme](https://github.com/MizaGBF/MizaBOT/blob/master/readme.md) for more detailed explanations.  
   
 ### Table of Contents
-1. Setup
+1. [Setup](https://github.com/MizaGBF/MizaBOT/wiki/Setup)
 2. Cog System
 3. Detailed Command List
