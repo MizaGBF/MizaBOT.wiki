@@ -10,7 +10,8 @@ First, we'll generate the bot Discord credentials.
 2. Click on **New Application** and input a name
 3. On your application page, click on the **Bot** tab on the left, then **Add Bot** and **Yes, do it** (rename your bot if you get an error)
 4. You can now **click to reveal the token**, copy it to the bot `config.json` file, in the `tokens` → `discord` field
-5. (Optional) You can change the Bot Avatar on the application page
+5. Enable the *PRESENCE INTENT* and *SERVER MEMBERS INTENT* on the bot pag 
+6. (Optional) You can change the Bot Avatar on the botpage
   
 ### Setting up Google Drive  
 [Google Drive](https://www.google.com/drive/) is used to load and save data, as Heroku offers no persistent storage.  
