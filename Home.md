@@ -1,6 +1,7 @@
 # MizaBOT  
 Welcome to the MizaBOT wiki.  
 You'll find various explanations about its inner working.  
+**Curently Outdated**  
   
 ### What is MizaBOT?  
 MizaBOT is my [Discord Bot](https://discord.com/) themed around the mobile game [Granblue Fantasy](http://game.granbluefantasy.jp).  
