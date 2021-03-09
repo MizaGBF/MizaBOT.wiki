@@ -80,13 +80,3 @@ Keep in mind a free account can only run the bot for around 22 days per month.
 5. Click on your app (the url should be `https://dashboard.heroku.com/apps/your-app-name`)
 6. Go to **Deploy** and under **Deploy using Heroku Git** to push the bot to Heroku
 7. The bot should be up and running. If not, check under **Worker** if there is a worker sets to `python3 bot.py`. You can also click on **More** and **view logs** to check error messages
-
-### Setting up Pastebin (Very Optional)  
-You might have noticed a `pastebin` section in `config.json`.  
-It's used for a very specific thing which is voluntary obfuscated in the bot code.  
-Long story short, you won't ever need to fill those but I'm still putting the steps here, in case the need arise in the future.  
-1. Go to [https://pastebin.com/api](https://pastebin.com/api) (you must be logged in)
-2. Get your key under **Your Unique Developer API Key** and input it in `config.json` under `pastebin` → `dev_key`
-3. Under `pastebin` → `user`, put your user name
-4. Under `pastebin` → `pass`, put your password
-5. Save and restart the bot, and use the hidden command `$getPastebinUserKey` to retrieve your user key and put it under `pastebin` → `user_key`. Save and restart again.
