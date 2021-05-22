@@ -1,5 +1,3 @@
-# Frequently Asked Questions  
-  
 ### How do I get an invite for your bot?  
 At the time of this writing, I don't publicly share my bot to anyone.  
 I'm using the free heroku hosting service which is slightly limiting, so I want to keep the bot resources as free as possible.  
