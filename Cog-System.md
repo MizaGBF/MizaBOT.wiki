@@ -1,4 +1,3 @@
-# Cog System
 Here, you'll find a simple guide on how this bot Cogs work and how you can make your own.  
 Each Cog is a collection of commands for a specific purpose.  
 Here's a link to the [discord.py documentation](https://discordpy.readthedocs.io/en/latest/ext/commands/cogs.html).  
