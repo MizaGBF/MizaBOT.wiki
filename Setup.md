@@ -1,4 +1,4 @@
-# Setup  
+
 You'll need a few things before starting.  
 The [Example](https://github.com/MizaGBF/MizaBOT/tree/master/example) folders contain `config.json` and `settings.yaml`, retrieve and put those beside the `bot.py` file.
 Disclaimer, the procedure might evolve in the future, I'm sorry if those instructions are inaccurate.  
