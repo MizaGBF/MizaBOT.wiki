@@ -41,25 +41,25 @@ Finally, the commands:
     @commands.cooldown(1, 10, commands.BucketType.guild)
     async def test(self, ctx):
         """The command description (Owner only)"""
-        await ctx.send(embed=self.bot.buildEmbed(title="Hello world", color=self.color))
+        await ctx.send(embed=self.bot.util.embed(title="Hello world", color=self.color))
 ```  
 In this example, you can see a few things:  
 1. The `@commands.command` line specifies the command can't be send to the bot via DM, the cooldown won't be triggered if the parsing fails and it has another name `another_name` (meaning both `$test` and `$another_name` will trigger this command)
 2. `@isOwner()` restrics the command usage to only the bot owner
 3. `@commands.cooldown(1, 10, commands.BucketType.guild)` makes the command limited to 1 usage per 10 seconds in each server.
-4. `ctx.send` is the basic way to send messages in the channel where the command got invoked. We use a Discord Embed to make it look nicer.
+4. `ctx.send` is the basic way to send messages in the channel where the command got invoked. We use a Discord Embed made using the `util` component to make it look nicer.
 
 ### Save Data
 What if you need to save data?  
-Everything is concentrated on [bot.py](https://github.com/MizaGBF/MizaBOT/blob/master/bot.py) but if you are making your own cog and don't want to touch `bot.py`, you can use the `extra` variable.  
+Save data are set into [bot.py](https://github.com/MizaGBF/MizaBOT/blob/master/component/data.py) but if you are making your own cog and don't want to fiddle with it, you can use the `extra` variable.  
 Here's a simple example:
 ```python
     @commands.command(no_pm=True, cooldown_after_parsing=True)
     @isOwner()
     async def input_test(self, ctx, *, txt : str):
         """This command save the txt variable (Owner only)"""
-        self.bot.extra['tutorial'] = txt
-        self.bot.savePending = True # to tell the bot we changed something
+        self.bot.data.save['extra']['tutorial'] = txt
+        self.bot.data.pending = True # to tell the bot we changed something
         await ctx.message.add_reaction('✅')
 
     @commands.command(no_pm=True, cooldown_after_parsing=True)
@@ -67,10 +67,10 @@ Here's a simple example:
     async def output_test(self, ctx):
         """This command retrieve the save data (Owner only)"""
         try:
-            await ctx.send(embed=self.bot.buildEmbed(title="Your wrote", description=self.bot.extra['tutorial'], color=self.color))
+            await ctx.send(embed=self.bot.buildEmbed(title="Your wrote", description=self.bot.data.save['extra']['tutorial'], color=self.color))
         except:
             await ctx.send(embed=self.bot.buildEmbed(title="I didn't find what your wrote", color=self.color))
 ```  
-1. The first command will save what your wrote after `$input_test` in `self.bot.extra['tutorial']`  
-2. `self.bot.savePending` is raised, the bot will save automatically to the google drive (it checks the flag every 10 minutes or in case of a shutdown)
+1. The first command will save what your wrote after `$input_test` in `self.bot.data.save['extra']['tutorial']`  
+2. `self.bot.data.pendingg` is raised, the bot will save automatically to the google drive (it checks the flag every 10 minutes or in case of a shutdown)
 3. `$output_test` will display what you wrote earlier
