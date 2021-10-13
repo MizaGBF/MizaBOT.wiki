@@ -48,9 +48,9 @@ You can retrieve a folder ID from its URL in your browser (example: `https://dri
 Some commands interacting with [Twitter](https://twitter.com) are enhanced via the Twitter API.  
 This step is optional and follow the same steps as my [Raidfinder](https://github.com/MizaGBF/Raidfinder) application.  
 1. Go to [https://developer.twitter.com/en/apply/account](https://developer.twitter.com/en/apply/account) to apply for a Developper account. You'll need a phone number linked to your account like in the past, but they also request a bit more informations to be sure you won't be misusing the API. You don't need to give personal informations.
-2. Once you have been approved, go to https://developer.twitter.com/en/apps to create a new App. For the website URL, just put whatever you want (i.e. google.com), it doesn't matter. Just ignore what isn't required.  
-3. In your app details, "Keys and tokens" tab, you'll find your consumer keys and access tokens (you may have to click create for these ones).
-4. Open `config.json` and put your keys in the `twitter` section, between `"` quotes.  
+2. Once you have been approved, go to https://developer.twitter.com/en/apps to create a new Project and its App.  
+3. In your app details, go to the "Keys and tokens" tab and copy your bearer token.
+4. Open `config.json` and put the token, in the `twitter` section at the `bearer` key, between `"` quotes (In doubt, check the [example config.json](https://github.com/MizaGBF/MizaBOT/blob/master/example/config.json), you'll see where it is).  
 
 At this point in time, your bot folder should look that way, or similar:  
 ![Folder](https://cdn.discordapp.com/attachments/614716155646705676/729729904228433981/unknown.png)
