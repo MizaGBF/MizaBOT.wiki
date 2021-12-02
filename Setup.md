@@ -58,7 +58,7 @@ You might now want to complete `config.json`.
 ### Inviting your bot to your server  
 1. Go back to the [Bot Page](https://discord.com/developers/applications/)
 2. Copy the **Client ID**
-3. Insert it into `https://discordapp.com/oauth2/authorize?client_id=HERE&scope=bot&permissions=1074252864` where I put `HERE`
+3. Insert it into `https://discordapp.com/oauth2/authorize?client_id=HERE&permissions=545394785367&scope=bot%20applications.commands` where I put `HERE`
 4. Visit the url in your browser and select the server where to invite the bot  
 You also can edit the permissions part, in the url, using [this tool](https://discordapi.com/permissions.html).  
 
