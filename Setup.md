@@ -1,4 +1,5 @@
-
+### Note: Don't ask for help if you have troubles, I wrote this mostly for educational purpose. I don't recommend you run a copy of my bot.
+  
 You'll need a few things before starting.  
 The [Example](https://github.com/MizaGBF/MizaBOT/tree/master/example) folders contain `config.json` and `settings.yaml`, retrieve and put those beside the `bot.py` file.
 Disclaimer, the procedure might evolve in the future, I'm sorry if those instructions are inaccurate.  
@@ -10,8 +11,7 @@ First, we'll generate the bot Discord credentials.
 2. Click on **New Application** and input a name
 3. On your application page, click on the **Bot** tab on the left, then **Add Bot** and **Yes, do it** (rename your bot if you get an error)
 4. You can now **click to reveal the token**, copy it to the bot `config.json` file, in the `tokens` → `discord` field
-5. Enable the *PRESENCE INTENT* and *SERVER MEMBERS INTENT* on the bot pag 
-6. (Optional) You can change the Bot Avatar on the botpage
+5. (Optional) You can change the Bot Avatar on the bot page
   
 ### Setting up Google Drive  
 [Google Drive](https://www.google.com/drive/) is used to load and save data, as Heroku offers no persistent storage.  
@@ -25,24 +25,16 @@ In the same way as discord, you'll need credentials, and it's a bit more complic
 7. On the application page, you can click **Download JSON** to retrieve your credentials
 8. Also, copy and paste the **Client ID** and **Client secret** on the right, to a safe place, we'll need those later.
 9. You'll need [Python](https://www.python.org/downloads/) on your computer.
-10. Make a new file, in a different place than the bot files, named `whatever.py`
-11. Open `whatever.py` and paste:  
-```python
-from pydrive.auth import GoogleAuth
-
-gauth = GoogleAuth()
-gauth.LocalWebserverAuth()
-gauth.SaveCredentialsFile("credentials.json")
-```  
-  
-12. Install [PyDrive](https://pypi.org/project/PyDrive/) with the command `pip install PyDrive` or `python -m pip install PyDrive` from a Windows commad prompt  
-13. Place `settings.yaml` beside `whatever.py` and open it
-14. Inside, input the **Client ID** and **Client secret** you copied earlier and save
-15. Run `whatever.py`, it should open your Web Browser and let you authentificate yourself
-16. **If everything went well**, a new file named `credentials.json` should have appeared. **Move this file to the bot folder**, beside `bot.py`. Do the same for `settings.yaml`.    
-17. Now go to [Google Drive](https://www.google.com/drive/) in your Web Browser and create two folder (one for the save data, one for the various files the bot might need). You can also create a third for the Bot Uploads but it's unused at the time of this writing.  
-18. Open `config.json` and add the folder IDs in `tokens` (`drive` is the save folder ID, `files` is the file folder ID, `upload` is the upload folder ID). Put them between `"` quotes or you'll get an error.
-You can retrieve a folder ID from its URL in your browser (example: `https://drive.google.com/drive/folders/Bunch_of_characters`, the ID is `Bunch_of_characters`)
+10. Copy [generate_gdrive_credentials.py](https://github.com/MizaGBF/MizaBOT/blob/master/tools/generate_gdrive_credentials.py) from the tools folder near bot.py.  
+11. Install [PyDrive](https://pypi.org/project/PyDrive/) with the command `pip install PyDrive` or `python -m pip install PyDrive` from a Windows command prompt  
+12. Place `settings.yaml` beside `generate_gdrive_credentials.py` and open it
+13. Inside, input the **Client ID** and **Client secret** you copied earlier and save
+14. Run `generate_gdrive_credentials.py`, it should open your Web Browser and let you authentificate yourself
+15. **If everything went well**, a new file named `credentials.json` should have appeared. **Move this file to the bot folder**, beside `bot.py`. Do the same for `settings.yaml`.    
+16. Now go to [Google Drive](https://www.google.com/drive/) in your Web Browser and create two folders (one for the save data, one for the various files the bot might need). You can also create a third for the Bot Uploads but it's unused at the time of this writing.  
+17. Open `config.json` and add the folder IDs in `tokens` (`drive` is the save folder ID, `files` is the file folder ID, `upload` is the upload folder ID). Put them between `"` quotes or you'll get an error.
+You can retrieve a folder ID from its URL in your browser (example: `https://drive.google.com/drive/folders/Bunch_of_characters`, the ID is `Bunch_of_characters`).
+18. Copy `save.json` from the `example` folder into the Goole Drive folder corresponding to `drive` in `config.json`.
 
 ### Setting up Twitter (Optional)  
 Some commands interacting with [Twitter](https://twitter.com) are enhanced via the Twitter API.  
