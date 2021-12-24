@@ -34,8 +34,11 @@ In the same way as discord, you'll need credentials, and it's a bit more complic
 16. Now go to [Google Drive](https://www.google.com/drive/) in your Web Browser and create two folders (one for the save data, one for the various files the bot might need). You can also create a third for the Bot Uploads but it's unused at the time of this writing.  
 17. Open `config.json` and add the folder IDs in `tokens` (`drive` is the save folder ID, `files` is the file folder ID, `upload` is the upload folder ID). Put them between `"` quotes or you'll get an error.
 You can retrieve a folder ID from its URL in your browser (example: `https://drive.google.com/drive/folders/Bunch_of_characters`, the ID is `Bunch_of_characters`).
-18. Copy `save.json` from the `example` folder into the Goole Drive folder corresponding to `drive` in `config.json`.
-
+18. Save data are stored compressed with the LZMA algorithm. Before doing anything, Copy `save.json` from the `example` folder into the `tools` folder and drag-n-drop it onto `save_lzma.py`. A `save.lzma` file should have been created. (You can remove the copied `save.json`)
+19. Upload `save.lzma` to the Goole Drive folder corresponding to `drive` in `config.json` and you are done.
+  
+Additional note: If you ever need to decompress a `save.lzma` file, you can also drag-n-drop it onto `save_lzma.py` to decompress it.  
+  
 ### Setting up Twitter (Optional)  
 Some commands interacting with [Twitter](https://twitter.com) are enhanced via the Twitter API.  
 This step is optional and follow the same steps as my [Raidfinder](https://github.com/MizaGBF/Raidfinder) application.  
