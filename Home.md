@@ -10,4 +10,5 @@ Check the [readme](https://github.com/MizaGBF/MizaBOT/blob/master/readme.md) or 
   
 ### Table of Contents
 1. [Setup](https://github.com/MizaGBF/MizaBOT/wiki/Setup)  
-2. [Cog System](https://github.com/MizaGBF/MizaBOT/wiki/Cog-System)  
+2. [Updating](https://github.com/MizaGBF/MizaBOT/wiki/Updating)  
+3. [Cog System](https://github.com/MizaGBF/MizaBOT/wiki/Cog-System)  
