@@ -75,3 +75,7 @@ Keep in mind a free account can only run the bot for around 22 days per month.
 5. Click on your app (the url should be `https://dashboard.heroku.com/apps/your-app-name`)
 6. Go to **Deploy** and under **Deploy using Heroku Git** to push the bot to Heroku
 7. The bot should be up and running. If not, check under **Worker** if there is a worker sets to `python3 bot.py`. You can also click on **More** and **view logs** to check error messages
+  
+### Additional Informations  
+1. The invitation link needs the application command scope. Edit your invitation link so it reads: `&scope=bot%20applications.commands`.  
+2. You can edit the invitation link default permissions by editing the value in the url. There is a calculator in the Discord Developer portal, under your application > Bot, at the bottom of the page. I use `1644905889015`.  
